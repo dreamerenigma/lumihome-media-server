@@ -1,7 +1,7 @@
 import app from './src/app.js';
 import { env } from './src/config/env.js';
 
-const server = app.listen(env.port, () => {
+const server = app.listen(env.port, '0.0.0.0', () => {
   console.log(`
 ========================================
   LumiHome Media Server

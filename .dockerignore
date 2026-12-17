@@ -1,0 +1,16 @@
+node_modules
+npm-debug.log*
+.env
+.env.*
+!.env.example
+
+serviceAccountKey.json
+*-service-account.json
+firebase-adminsdk-*.json
+
+.git
+.gitignore
+
+coverage
+dist
+.DS_Store
